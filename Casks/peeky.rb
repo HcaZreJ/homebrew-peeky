@@ -1,6 +1,6 @@
 cask "peeky" do
-  version "0.5.0"
-  sha256 "a4e4b7b5dc06ac376993fca693c15fa0d00412cea30362603d1f95882315e74b"
+  version "0.6.0"
+  sha256 "3b38e4ffaa94c052af815d15effca57b907d56528b6bc5d1832c00407c4af9be"
 
   url "https://github.com/HcaZreJ/Peeky/releases/download/v#{version}/Peeky-v#{version}.zip"
   name "Peeky"
